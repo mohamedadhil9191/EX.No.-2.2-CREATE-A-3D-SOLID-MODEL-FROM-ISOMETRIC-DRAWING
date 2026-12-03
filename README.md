@@ -26,7 +26,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
 10. Type the Tab button and enter the values dia 16mm
 11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+12. Click Finish Sketch after completing..
 
 ## STEP-4: Extrude Sketch in XY Plane
 1.	Select Extrude.
